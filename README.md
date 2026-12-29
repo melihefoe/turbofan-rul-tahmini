@@ -72,7 +72,7 @@ streamlit run app.py
 
 ## Veri kaynağı ve lisans
 
-A. Saxena, K. Goebel, D. Simon, N. Eklund, "Damage Propagation Modeling for Aircraft Engine Run-to-Failure Simulation," PHM08, 2008. NASA Ames Prognostics Center of Excellence tarafından kamuya açık yayımlanmış bir simülasyon verisidir ve kişisel veri içermez. [Lisans ifadesini Kaggle/NASA sayfasından teyit edip buraya yazın.]
+A. Saxena, K. Goebel, D. Simon, N. Eklund, "Damage Propagation Modeling for Aircraft Engine Run-to-Failure Simulation," PHM08, 2008. NASA Ames Prognostics Center of Excellence tarafından kamuya açık yayımlanmış bir simülasyon verisidir ve kişisel veri içermez.
 
 ## Sınırlılıklar
 
